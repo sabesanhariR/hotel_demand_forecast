@@ -1,0 +1,22 @@
+# env
+.env
+.venv/
+
+# cache and system files
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# data and outputs
+input_files/
+output_files/
+
+# file types
+*.csv
+*.xlsx
+*.pkl
+*.png
+*.jpg
+*.html
+
+!docs/*.png
