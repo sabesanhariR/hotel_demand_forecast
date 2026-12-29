@@ -62,6 +62,18 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Dashboard
+After running `python main.py`, start the interactive viewer by running this command:
+
+```bash
+python app.py
+```
+
+Open http://127.0.0.1:8050. The Historical tab shows rooms occupied per night, with a date range slider and hotel filter. The Forecast tab shows out-of-sample backtest predictions (January to August 2017), with a nominal 90% band, an error panel and a data table. The band's coverage is in-sample and hasn't been tested. The dashboard's colours are an estimate from a website that I really liked ([RevOpt](https://www.getrevopt.com)) - these are not official brand values.
+
+![Historical Trend tab](docs/app_historical.png)
+![Forecast tab](docs/app_forecast.png)
+
 ## About this project
 A weekend project to test how well an LLM assistant can build a demand-forecasting pipeline from dictated instructions. I dictated each step and the assistant (Perplexity - Claude Sonnet 5.5) wrote the code. I ran it, committed and pushed it, and pasted the console output back for review. Modelling decisions, such as what counts as demand, which rows to keep and how to split the data, were discussed and settled step by step. My own ML background probably made my instructions more precise than a beginner's, so this may overstate what a first-time user would get. I'd welcome a comparison with a repo built by someone without that experience.
 

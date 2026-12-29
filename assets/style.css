@@ -1,0 +1,25 @@
+body {
+    background-color: #101010;
+}
+
+/* Checklist labels and checkbox colour */
+label {
+    color: #ECECE8;
+}
+input[type="checkbox"] {
+    accent-color: #E25A20;
+}
+
+/* View data button: orange outline, fills orange with black text on hover */
+.view-data-btn {
+    border-color: #E25A20;
+    color: #E25A20;
+    background-color: transparent;
+}
+.view-data-btn:hover,
+.view-data-btn:focus,
+.view-data-btn:active {
+    background-color: #E25A20 !important;
+    border-color: #E25A20 !important;
+    color: #000000 !important;
+}

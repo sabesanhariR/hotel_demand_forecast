@@ -23,3 +23,9 @@ traitlets==5.16.1
 typing_extensions==4.16.0
 tzdata==2026.6
 wcwidth==0.9.6
+holidays
+lightgbm==4.7.0
+matplotlib==3.11.2
+dash==4.5.2
+plotly==7.3.0
+dash_bootstrap_components==2.0.4
